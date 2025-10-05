@@ -6,10 +6,11 @@ public enum Symbol {
     EMPTY('_');
 
     private final char symbol;
+    
     Symbol(char symbol) {
         this.symbol = symbol;
     }
-    public char getSymbol() {
+    public char getChar() {
         return symbol;
     }
 }

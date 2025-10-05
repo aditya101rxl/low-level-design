@@ -6,13 +6,13 @@ public class Player {
     private final Symbol symbol;
     private final String username;
 
-    public Player(Symbol symbol, String username) {
+    public Player(String name, Symbol symbol) {
         this.symbol = symbol;
-        this.username = username;
+        this.username = name;
     }
 
     public Symbol getSymbol() {
-        reutrn this.symbol;
+        return this.symbol;
     }
     public String getName() {
         return this.username;
